@@ -1,0 +1,5 @@
+Model,Mean_CV_MAE,Mean_CV_RMSE,Mean_CV_R2
+XGBoost Baseline 109 Features,12.0342,17.2678,0.828
+XGBoost Config 2,12.0824,17.1708,0.8301
+XGBoost Config 3,12.1957,17.1715,0.8301
+XGBoost 124 Features,12.0212,17.2484,0.8283
