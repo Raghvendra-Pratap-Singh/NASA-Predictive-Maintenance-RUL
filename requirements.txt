@@ -6,3 +6,5 @@ xgboost
 shap
 joblib
 jupyter
+scipy
+statsmodels
